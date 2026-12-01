@@ -217,3 +217,193 @@ h1, h2, h3, h4 {
     color: var(--texto-default-color); cursor: pointer;
   }
 }
+/* ==========================================
+   LAYOUT DE ARTÍCULOS Y PÁGINAS (BLOG / SLUGS)
+   ========================================== */
+.post-layout-wrapper {
+  max-width: 950px;
+  margin: 3rem auto 6rem;
+  padding: 0 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 3.5rem;
+}
+
+/* PORTADA ADAPTABLE AL TEXTO (Mantiene proporción 16:9 y crece si el título es largo) */
+.post-hero-wrapper {
+  width: 100%;
+  border-radius: var(--radius-card, 24px);
+  overflow: hidden;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.06);
+  position: relative;
+}
+
+.hero-aspect-ratio {
+  width: 100%;
+  min-height: clamp(340px, 48vw, 530px);
+  position: relative;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  transition: transform 0.6s cubic-bezier(0.165, 0.84, 0.44, 1);
+}
+
+.post-hero-wrapper:hover .hero-aspect-ratio {
+  transform: scale(1.03);
+}
+
+.hero-dark-gradient {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 0) 20%,
+    rgba(0, 0, 0, 0.25) 40%,
+    rgba(0, 0, 0, 0.60) 60%
+  );
+  z-index: 1;
+}
+
+.hero-text-overlay {
+  position: relative;
+  width: 100%;
+  padding: 5rem 3.5rem 3.25rem;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.6s cubic-bezier(0.165, 0.84, 0.44, 1);
+}
+
+.post-hero-wrapper:hover .hero-text-overlay {
+  transform: scale(0.97);
+}
+
+.hero-title {
+  color: #FFFFFF !important;
+  font-size: clamp(1.45rem, 3.6vw, 2.65rem);
+  line-height: 1.25;
+  text-shadow: 0 4px 15px rgba(0, 0, 0, 0.7);
+  margin: 0;
+  text-wrap: balance;
+  overflow-wrap: break-word;
+}
+
+.hero-title2 {
+  color: #FFFFFF !important;
+  font-size: clamp(3rem, 4vw, 6rem);
+  line-height: 1.1;
+  margin: 0;
+  text-wrap: balance;
+  overflow-wrap: break-word;
+}
+
+/* BLOQUE PRINCIPAL DE CONTENIDO */
+.content-block {
+  border-radius: var(--radius-card, 24px);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.04);
+  padding: 4rem 3.5rem;
+}
+
+/* ESTILOS INTERNOS DEL MARKDOWN */
+.contenido-cliente p {
+  margin-bottom: 1.5rem;
+  font-size: 1.08rem;
+}
+
+.contenido-cliente h2,
+.contenido-cliente h3 {
+  margin-top: 2.5rem;
+  margin-bottom: 1rem;
+  color: var(--titulos-default-color);
+}
+
+.contenido-cliente img {
+  border-radius: var(--radius-sm, 8px);
+  margin: 2rem 0;
+  width: 100%;
+}
+
+.contenido-cliente ul,
+.contenido-cliente ol {
+  margin-bottom: 1.5rem;
+  padding-left: 1.75rem;
+  font-size: 1.08rem;
+}
+
+.contenido-cliente li {
+  margin-bottom: 0.5rem;
+}
+
+.contenido-cliente blockquote {
+  border-left: 3px solid var(--color-acento);
+  padding-left: 1.25rem;
+  margin: 1.75rem 0;
+  font-style: italic;
+}
+
+/* PIE DEL ARTÍCULO: FECHA */
+.post-meta-footer {
+  margin-top: 3.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid rgba(0, 0, 0, 0.08);
+  text-align: left;
+}
+
+.post-meta-date {
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--texto-default-color);
+  opacity: 0.6;
+  margin: 0;
+}
+
+/* ==========================================
+   RESPONSIVE MÓVIL PARA ARTÍCULOS Y PÁGINAS
+   ========================================== */
+@media (max-width: 768px) {
+  .post-layout-wrapper {
+    margin: 1.25rem auto 4rem;
+    padding: 0 0.75rem;
+    gap: 1.75rem;
+  }
+
+  .post-hero-wrapper {
+    border-radius: 18px;
+  }
+
+  .hero-aspect-ratio {
+    min-height: 260px;
+  }
+
+  .hero-text-overlay {
+    padding: 3.5rem 1.35rem 1.65rem;
+  }
+
+  .hero-title {
+    font-size: clamp(1.3rem, 5.5vw, 1.75rem);
+  }
+
+  .content-block {
+    border-radius: 18px;
+    padding: 1.85rem 1.25rem;
+  }
+
+  .contenido-cliente p,
+  .contenido-cliente ul,
+  .contenido-cliente ol {
+    font-size: 1rem;
+  }
+
+  .contenido-cliente ul,
+  .contenido-cliente ol {
+    padding-left: 1.35rem;
+  }
+
+  .post-meta-footer {
+    margin-top: 2.5rem;
+  }
+}
