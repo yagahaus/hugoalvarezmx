@@ -1,8 +1,14 @@
 ---
 import content from '../data/coordinador.json';
 
-const canonicalUrl = Astro.url ? Astro.url.href : 'https://www.hugoalvarez.mx/coordinador';
-const siteOrigin = Astro.site ? Astro.site.origin : (Astro.url ? Astro.url.origin : 'https://www.hugoalvarez.mx');
+const productionOrigin = 'https://www.hugoalvarez.mx';
+const siteOrigin = Astro.site ? Astro.site.origin : productionOrigin;
+
+const canonicalUrl =
+  Astro.url && !Astro.url.hostname.includes('localhost')
+    ? new URL(Astro.url.pathname, siteOrigin).href
+    : new URL('/coordinador', siteOrigin).href;
+
 const ogImageAbsolute = new URL(content.meta.ogImage, siteOrigin).href;
 
 const schemaJsonLd = {
