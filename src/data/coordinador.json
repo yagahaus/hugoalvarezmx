@@ -1,0 +1,98 @@
+{
+  "meta": {
+    "title": "Ing. Hugo Álvarez Carbajal | Vinculación Empresarial Salina Cruz",
+    "description": "Emprender para crecer y poner a Salina Cruz en movimiento. Conoce el manifiesto, súmate a la vinculación empresarial y consulta la identidad de marca oficial.",
+    "siteName": "Hugo Álvarez Carbajal • Vinculación Empresarial",
+    "ogImage": "/assets/images/landing-empresarial/og-image.jpg",
+    "favicon": "/assets/images/landing-empresarial/favicon.svg",
+    "brandUrl": "https://www.hugoalvarez.mx",
+    "formUrl": "https://voz.hugoalvarez.mx/vinculacion",
+    "manifestoPdf": "/assets/manifiesto-empresarial.pdf"
+  },
+  "navbar": {
+    "logo": "/assets/images/landing-empresarial/logoperfil.svg",
+    "logoAlt": "Hugo Álvarez - Inicio",
+    "homeHref": "#inicio",
+    "menuTitle": "Secciones",
+    "links": [
+      { "label": "Inicio", "href": "#inicio" },
+      { "label": "Manifiesto", "href": "#manifiesto" },
+      { "label": "Vincúlate", "href": "#vinculate" },
+      { "label": "Manual de marca", "href": "#manual-de-marca" }
+    ]
+  },
+  "bloque1": {
+    "logo": "/assets/images/landing-empresarial/logoperfil.svg",
+    "logoAlt": "Logo de Perfil - Hugo Álvarez",
+    "foto": "/assets/images/landing-empresarial/fotoperfil.svg",
+    "fotoAlt": "Foto de Perfil - Ing. Hugo Álvarez Carbajal"
+  },
+  "bloque2": {
+    "tag": "NUESTRA VISIÓN Y COMPROMISO",
+    "line1": "La cultura del esfuerzo que pone a",
+    "line2Prefix": "Salina Cruz ",
+    "line2Highlight": "en movimiento",
+    "ctaLabel": "LEER MANIFIESTO COMPLETO",
+    "pdfUrl": "/assets/manifiesto-empresarial.pdf"
+  },
+  "bloque3": {
+    "eyebrow": "¿TIENES UN NEGOCIO O QUIERES PONER UNO?",
+    "title": "VINCÚLATE",
+    "description": "Acércate a nuestras mesas de asesoría, capacitación y acompañamiento para hacer crecer tu proyecto en Salina Cruz.",
+    "ctaLabel": "LLENA ESTE FORMULARIO",
+    "ctaUrl": "https://voz.hugoalvarez.mx/vinculacion",
+    "images": [
+      "/assets/images/landing-empresarial/1.jpeg",
+      "/assets/images/landing-empresarial/2.jpeg",
+      "/assets/images/landing-empresarial/3.jpeg",
+      "/assets/images/landing-empresarial/4.jpeg",
+      "/assets/images/landing-empresarial/5.jpeg",
+      "/assets/images/landing-empresarial/6.jpeg"
+    ]
+  },
+  "bloque4": {
+    "tag": "MANUAL DE MARCA • IDENTIDAD Y TERRITORIO",
+    "title": "Oficinas, textiles y diversos utilitarios",
+    "subtitle": "Lineamientos visuales para la sede de Vinculación Empresarial, polos institucionales, banners verticales, lonas y materiales de campo en Salina Cruz.",
+    "featuredImage": "/assets/images/landing-empresarial/v-ejemplo-rotulacion.jpg",
+    "featuredAlt": "Propuesta de rotulación exterior y presencia institucional en sede",
+    "featuredCaption": "Ejemplo integral de rotulación exterior, fachada y señalética oficial de la Coordinación Municipal de Vinculación Empresarial en Salina Cruz, ubicado en Salón Zuleta, Playa Abierta, Salina Cruz, Oaxaca.",
+    "gallery": [
+      {
+        "src": "/assets/images/landing-empresarial/v-0.jpg",
+        "title": "Lona de Hugo Álvarez, coordinador municipal de vinculación empresarial",
+        "alt": "Lona de Hugo Álvarez, coordinador municipal de vinculación empresarial"
+      },
+      {
+        "src": "/assets/images/landing-empresarial/v-1.jpg",
+        "title": "Lonas \"La cultura del esfuerzo en Salina Cruz\"",
+        "alt": "Lonas \"La cultura del esfuerzo en Salina Cruz\""
+      },
+      {
+        "src": "/assets/images/landing-empresarial/v-2.jpg",
+        "title": "Capacitaciones",
+        "alt": "Foros de capacitación y vinculación"
+      },
+      {
+        "src": "/assets/images/landing-empresarial/v-3.jpg",
+        "title": "Anuncio \"Vincúlate\"",
+        "alt": "Anuncio \"Vincúlate\""
+      },
+      {
+        "src": "/assets/images/landing-empresarial/v-4.jpg",
+        "title": "Textiles",
+        "alt": "Textiles"
+      },
+      {
+        "src": "/assets/images/landing-empresarial/v-5.jpg",
+        "title": "Brigadas de vinculación",
+        "alt": "Brigadas de vinculación"
+      }
+    ]
+  },
+  "footer": {
+    "logo": "/assets/images/landing-empresarial/logoperfil.svg",
+    "logoAlt": "Hugo Álvarez - Sitio Principal",
+    "href": "https://www.hugoalvarez.mx"
+  }
+}
